@@ -1,0 +1,20 @@
+name: cim_enerji_robot
+description: CIM ENERJI Arslan Robot Saha Kontrol Uygulamasi
+publish_to: 'none'
+version: 2.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  wifi_scan: ^0.4.1+1
+  web_socket_channel: ^3.0.1
+  audioplayers: ^6.1.0
+  image_picker: ^1.1.2
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/tuu_alarm.wav
